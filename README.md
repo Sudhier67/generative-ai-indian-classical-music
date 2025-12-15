@@ -9,7 +9,7 @@ while preserving raga-specific constraints.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 - LSTM-based sequence modeling for music generation
 - MIDI preprocessing and encoding using Music21
 - Raga-aware constraints to preserve melodic authenticity
@@ -19,7 +19,7 @@ while preserving raga-specific constraints.
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 - Input: Encoded MIDI note sequences
 - Two stacked LSTM layers (128 units)
 - Dense layer with Softmax activation
@@ -28,14 +28,14 @@ while preserving raga-specific constraints.
 
 ---
 
-## 📊 Results
+## Results
 - Final training loss: **0.0837**
 - Generated musically coherent raga-based melodies
 - Successfully preserved ascending and descending raga rules
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - Python
 - TensorFlow / Keras
 - LSTM
